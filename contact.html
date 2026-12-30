@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find North Star Bakery hours and location or request a pre-order for pickup.">
+  <title>Contact and Pre-Orders | North Star Bakery</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="175" height="149">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About the Bakery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Contact Us and Request a Pre-Order</h1>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Inquiry and Pre-Order Request</h2>
+      <p>Use this form to tell us what you would like to order or ask. On the finished site, our team will reply by email within one business day to confirm details. This HTML prototype demonstrates the form only and does not send requests.</p>
+      <p>Fields marked "required" must be completed.</p>
+
+      <!-- No server exists yet, so sending a valid form may show an error page. -->
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+          <p>
+            <label for="name">Name (required)</label>
+            <input type="text" id="name" name="name" autocomplete="name" minlength="2" maxlength="80" required>
+          </p>
+          <p>
+            <label for="email">Email (required)</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Request Type (required)</legend>
+          <p>
+            <input type="radio" id="type-preorder" name="request-type" value="pre-order" required>
+            <label for="type-preorder">Pre-order</label>
+          </p>
+          <p>
+            <input type="radio" id="type-event" name="request-type" value="event">
+            <label for="type-event">Event or large order</label>
+          </p>
+          <p>
+            <input type="radio" id="type-question" name="request-type" value="question">
+            <label for="type-question">General question</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Request Details</legend>
+          <p>
+            <label for="pickup-date">Pickup date (for orders)</label>
+            <input type="date" id="pickup-date" name="pickup-date">
+          </p>
+          <p>
+            <label for="item-details">Item details or question (required)</label>
+            <textarea id="item-details" name="item-details" rows="5" cols="40" maxlength="1000" required></textarea>
+          </p>
+          <p>
+            <label for="allergy-notes">Allergy notes (if applicable)</label>
+            <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40" maxlength="500"></textarea>
+          </p>
+        </fieldset>
+
+        <button type="submit">Send Request</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">Location</h2>
+      <address>125 Maple Avenue, Minneapolis, MN 55401</address>
+      <p>Street parking is available nearby. Use the storefront entrance for pickup and let us know if you need help with your order.</p>
+    </section>
+
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Hours of Operation</h2>
+      <table>
+        <caption>Weekly bakery hours</caption>
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Monday to Friday</th><td>7 a.m. to 5 p.m.</td></tr>
+          <tr><th scope="row">Saturday</th><td>8 a.m. to 3 p.m.</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery</p>
+    <p>Baked with care for our neighborhood.</p>
+  </footer>
+</body>
+</html>
