@@ -226,3 +226,46 @@ thead th { color: var(--charcoal); }
   .contact-layout > aside { flex: 1 1 0; min-width: 17rem; }
   .footer-inner { flex-direction: row; justify-content: space-between; gap: 1rem; }
 }
+
+/* Touchstone 4: saved favorites and accessible validation feedback */
+[hidden] { display: none !important; }
+
+.favorites-panel {
+  border: 2px solid var(--peach);
+  border-radius: 0.7rem;
+  padding: 1.25rem;
+}
+.favorites-status { color: var(--brown); font-weight: 700; }
+.favorites-list { padding-left: 1.35rem; }
+.favorite-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; }
+.secondary-button {
+  color: var(--brown);
+  background: var(--cream);
+  padding: 0.6rem 0.85rem;
+  font-size: 0.95rem;
+}
+.secondary-button:hover { background: var(--brown); color: var(--cream); }
+.favorite-button { margin-top: 0.85rem; }
+.favorite-button[aria-pressed="true"] {
+  background: var(--peach);
+  border-color: var(--brown);
+  color: var(--charcoal);
+}
+.favorite-button[aria-pressed="true"]:hover { background: var(--brown); color: var(--cream); }
+.contact-favorites { margin-top: 1rem; margin-bottom: 1.3rem; padding: 1rem; }
+.field-note { margin-top: 0.6rem; font-size: 0.95rem; }
+.field-note:empty { display: none; }
+.field-error {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--brown);
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+input[aria-invalid="true"], textarea[aria-invalid="true"] { border: 2px solid var(--brown); }
+input[type="radio"][aria-invalid="true"] { outline: 2px solid var(--brown); outline-offset: 2px; }
+.form-feedback { margin-top: 1rem; padding: 0.9rem; border: 2px solid var(--peach); border-radius: 0.4rem; font-weight: 700; }
+@media (min-width: 768px) {
+  .favorites-panel { padding: 1.5rem; }
+  .contact-favorites { padding: 1.1rem; }
+}

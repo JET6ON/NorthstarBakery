@@ -6,6 +6,7 @@
   <meta name="description" content="Browse North Star Bakery breads, pastries, cakes, and pre-order options.">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -30,6 +31,17 @@
       <p>Find something for your morning commute or your next celebration. Browse our menu, then send a pre-order request; there is no online checkout.</p>
     </div>
 
+    <section class="favorites-panel" id="favorites-panel" aria-labelledby="favorites-heading" hidden>
+      <h2 id="favorites-heading">Your Bakery Favorites</h2>
+      <p>Save the baked goods you want to order later. Your choices stay in this browser.</p>
+      <p id="favorites-status" class="favorites-status" role="status" aria-live="polite">No favorites saved yet.</p>
+      <ul id="favorites-list" class="favorites-list" hidden></ul>
+      <div class="favorite-actions">
+        <a class="button" id="favorites-preorder" href="contact.html?favorites=1#form-heading" hidden>Use favorites in a pre-order</a>
+        <button class="secondary-button" id="clear-favorites" type="button" hidden>Clear favorites</button>
+      </div>
+    </section>
+
     <section aria-labelledby="breads-heading">
       <h2 class="category-heading" id="breads-heading">Breads</h2>
       <p class="price-range">Price range: $5 to $8 per loaf</p>
@@ -42,16 +54,19 @@
           <img src="images/bakery-signature-loaf_c.png" alt="Round, dark-crusted Signature Loaf dusted with flour on a striped cloth" width="240" height="240">
           <figcaption>Signature Loaf: Our slow-fermented house bread makes a hearty addition to family meals. $8 per loaf; contains wheat.</figcaption>
         </figure>
+        <button class="favorite-button secondary-button" type="button" data-product="signature-loaf" aria-pressed="false" aria-label="Save Signature Loaf as a favorite" hidden>Save favorite</button>
       </article>
 
       <article class="card">
         <h3>Honey Oat Bread</h3>
         <p>A gently sweet sandwich loaf made with oats and honey. $7; contains wheat and oats.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="honey-oat-bread" aria-pressed="false" aria-label="Save Honey Oat Bread as a favorite" hidden>Save favorite</button>
       </article>
 
       <article class="card">
         <h3>Country White Bread</h3>
         <p>A soft classic loaf for sandwiches or toast. $5; contains wheat.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="country-white-bread" aria-pressed="false" aria-label="Save Country White Bread as a favorite" hidden>Save favorite</button>
       </article>
       </div>
     </section>
@@ -64,11 +79,13 @@
       <article class="card">
         <h3>Butter Croissant</h3>
         <p>Flaky, buttery layers made for a morning coffee break. $3.50; contains wheat, milk, and egg.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="butter-croissant" aria-pressed="false" aria-label="Save Butter Croissant as a favorite" hidden>Save favorite</button>
       </article>
 
       <article class="card">
         <h3>Chocolate Chip Cookie</h3>
         <p>A golden cookie with chocolate chips and a soft center. $4; contains wheat, milk, and egg.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="chocolate-chip-cookie" aria-pressed="false" aria-label="Save Chocolate Chip Cookie as a favorite" hidden>Save favorite</button>
       </article>
       </div>
     </section>
@@ -81,11 +98,13 @@
       <article class="card">
         <h3>Vanilla Celebration Cake</h3>
         <p>A tender vanilla cake with buttercream frosting for birthdays. From $30; contains wheat, milk, and egg.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="vanilla-celebration-cake" aria-pressed="false" aria-label="Save Vanilla Celebration Cake as a favorite" hidden>Save favorite</button>
       </article>
 
       <article class="card">
         <h3>Chocolate Layer Cake</h3>
         <p>Rich chocolate cake with chocolate frosting, ideal for gatherings. From $40; contains wheat, milk, and egg.</p>
+        <button class="favorite-button secondary-button" type="button" data-product="chocolate-layer-cake" aria-pressed="false" aria-label="Save Chocolate Layer Cake as a favorite" hidden>Save favorite</button>
       </article>
       </div>
     </section>
