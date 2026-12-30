@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Find North Star Bakery hours and location or request a pre-order for pickup.">
   <title>Contact and Pre-Orders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header>
-    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="175" height="149">
+  <header class="site-header">
+    <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home"><img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="175" height="149"></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -19,11 +21,14 @@
         <li><a href="contact.html" aria-current="page">Contact and Pre-Orders</a></li>
       </ul>
     </nav>
+    </div>
   </header>
 
   <main id="main-content">
-    <h1>Contact Us and Request a Pre-Order</h1>
-
+    <div class="page-intro">
+      <h1>Contact Us and Request a Pre-Order</h1>
+    </div>
+    <div class="contact-layout split">
     <section aria-labelledby="form-heading">
       <h2 id="form-heading">Inquiry and Pre-Order Request</h2>
       <p>Use this form to tell us what you would like to order or ask. On the finished site, our team will reply by email within one business day to confirm details. This HTML prototype demonstrates the form only and does not send requests.</p>
@@ -45,15 +50,15 @@
 
         <fieldset>
           <legend>Request Type (required)</legend>
-          <p>
+          <p class="radio-option">
             <input type="radio" id="type-preorder" name="request-type" value="pre-order" required>
             <label for="type-preorder">Pre-order</label>
           </p>
-          <p>
+          <p class="radio-option">
             <input type="radio" id="type-event" name="request-type" value="event">
             <label for="type-event">Event or large order</label>
           </p>
-          <p>
+          <p class="radio-option">
             <input type="radio" id="type-question" name="request-type" value="question">
             <label for="type-question">General question</label>
           </p>
@@ -79,6 +84,7 @@
       </form>
     </section>
 
+    <aside class="contact-details" aria-label="Visiting the bakery">
     <section aria-labelledby="location-heading">
       <h2 id="location-heading">Location</h2>
       <address>125 Maple Avenue, Minneapolis, MN 55401</address>
@@ -99,11 +105,15 @@
         </tbody>
       </table>
     </section>
+    </aside>
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
     <p>&copy; 2026 North Star Bakery</p>
     <p>Baked with care for our neighborhood.</p>
+    </div>
   </footer>
 </body>
 </html>

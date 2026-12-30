@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore North Star Bakery, fresh baked goods, weekly specials, and pre-orders.">
   <title>Home | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header>
-    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="175" height="149">
+  <header class="site-header">
+    <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home"><img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="175" height="149"></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -19,39 +21,45 @@
         <li><a href="contact.html">Contact and Pre-Orders</a></li>
       </ul>
     </nav>
+    </div>
   </header>
 
   <main id="main-content">
-    <h1>Welcome to North Star Bakery</h1>
-
-    <section aria-labelledby="welcome-heading">
-      <h2 id="welcome-heading">Welcome</h2>
-      <img src="images/bakery-storefront_c.png" alt="Bakery storefront with a glass door and bread-filled display window" width="320" height="191">
-      <p>Stop in for something fresh from our ovens. Whether you are heading to work, picking up a family treat, or planning a celebration, we are happy to bake for you.</p>
-      <p><a href="contact.html">Request a pre-order</a></p>
+    <section class="hero split" aria-labelledby="welcome-heading">
+      <div class="hero-copy">
+        <h1 id="welcome-heading">Welcome to North Star Bakery</h1>
+        <p>Stop in for something fresh from our ovens. Whether you are heading to work, picking up a family treat, or planning a celebration, we are happy to bake for you.</p>
+        <p><a class="button" href="contact.html">Request a pre-order</a></p>
+      </div>
+      <img class="hero-image" src="images/bakery-storefront_c.png" alt="Bakery storefront with a glass door and bread-filled display window" width="1200" height="715">
     </section>
 
     <section aria-labelledby="known-for-heading">
       <h2 id="known-for-heading">What We're Known For</h2>
-      <ul>
-        <li>Hand-shaped breads with a crisp crust and soft center, perfect for sharing.</li>
-        <li>Buttery pastries for breakfast, coffee breaks, and little moments of joy.</li>
-        <li>Made-to-order cakes for birthdays, family gatherings, and special events.</li>
+      <ul class="specialty-list">
+        <li><strong>Hand-shaped breads</strong> A crisp crust and soft center, perfect for sharing.</li>
+        <li><strong>Buttery pastries</strong> For breakfast, coffee breaks, and little moments of joy.</li>
+        <li><strong>Made-to-order cakes</strong> For birthdays, family gatherings, and special events.</li>
       </ul>
     </section>
 
-    <section aria-labelledby="featured-heading">
-      <h2 id="featured-heading">Featured Item of the Week</h2>
-      <h3>Chocolate Chip Cookie</h3>
+    <section class="featured" aria-labelledby="featured-heading">
+      <div class="split">
       <!-- Wide screens load the large image; smaller screens load the small one. -->
       <picture>
         <source media="(min-width: 768px)" srcset="images/bakery-feature-large_c.png" width="600" height="300">
         <img src="images/bakery-feature-small_c.png" alt="Display trays of assorted cookies, including chocolate chip cookies" width="300" height="300">
       </picture>
-      <p>A golden cookie with chocolate chips, a soft center, and crisp edges. Enjoy one for $4.</p>
+        <div class="feature-copy">
+          <h2 id="featured-heading">Featured Item of the Week</h2>
+          <h3>Chocolate Chip Cookie</h3>
+          <p>A golden cookie with chocolate chips, a soft center, and crisp edges. <span class="feature-price">Enjoy one for $4.</span></p>
+          <p><a href="products.html">Browse all baked goods</a></p>
+        </div>
+      </div>
     </section>
 
-    <section aria-labelledby="visit-heading">
+    <section class="visit" aria-labelledby="visit-heading">
       <h2 id="visit-heading">Hours and Location</h2>
       <p>Open Monday to Friday, 7 a.m. to 5 p.m.; Saturday, 8 a.m. to 3 p.m.; closed Sunday.</p>
       <address>125 Maple Avenue, Minneapolis, MN 55401</address>
@@ -59,9 +67,11 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
     <p>&copy; 2026 North Star Bakery</p>
     <p>Baked with care for our neighborhood.</p>
+    </div>
   </footer>
 </body>
 </html>
