@@ -1,0 +1,28 @@
+name: Touchstone 4 Browser Verification
+on:
+  push:
+    branches:
+      - touchstone4-browser-test
+permissions:
+  contents: read
+jobs:
+  browser-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Run the static website and verify browser behavior
+        run: |
+          python3 -m http.server 8000 > /tmp/northstar-server.log 2>&1 &
+          node browser-test.cjs
+      - name: Capture evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: touchstone4-browser-evidence
+          path: touchstone4-test-screenshots/*.png
+          retention-days: 1
